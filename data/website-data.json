@@ -1,0 +1,341 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "title": "Modern Villa Residence",
+      "category": "Residential",
+      "location": "California",
+      "year": "2024",
+      "description": "A stunning contemporary villa featuring clean lines and sustainable materials.",
+      "details": "This modern villa represents the pinnacle of contemporary residential design. Featuring floor-to-ceiling windows, an open-plan layout, and sustainable materials throughout, this home seamlessly blends indoor and outdoor living. The design incorporates smart home technology, energy-efficient systems, and locally sourced materials.",
+      "client": "Johnson Family",
+      "area": "4,500 sq ft",
+      "duration": "18 months",
+      "featured": true,
+      "main_image": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg",
+      "project_images": [
+        {
+          "id": "1-1",
+          "image_url": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg",
+          "alt_text": "Modern Villa Exterior",
+          "sort_order": 1
+        },
+        {
+          "id": "1-2",
+          "image_url": "https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg",
+          "alt_text": "Modern Villa Interior",
+          "sort_order": 2
+        },
+        {
+          "id": "1-3",
+          "image_url": "https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg",
+          "alt_text": "Modern Villa Living Room",
+          "sort_order": 3
+        }
+      ],
+      "created_at": "2024-01-15T10:00:00Z",
+      "updated_at": "2024-01-15T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "title": "Corporate Headquarters",
+      "category": "Commercial",
+      "location": "New York",
+      "year": "2023",
+      "description": "State-of-the-art office building designed for maximum productivity and wellness.",
+      "details": "A revolutionary approach to corporate architecture that prioritizes employee wellbeing and environmental sustainability. The building features advanced HVAC systems, natural lighting optimization, and flexible workspace configurations.",
+      "client": "Tech Innovations Corp",
+      "area": "25,000 sq ft",
+      "duration": "24 months",
+      "featured": true,
+      "main_image": "https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg",
+      "project_images": [
+        {
+          "id": "2-1",
+          "image_url": "https://images.pexels.com/photos/2219024/pexels-photo-2219024.jpeg",
+          "alt_text": "Corporate Headquarters Exterior",
+          "sort_order": 1
+        },
+        {
+          "id": "2-2",
+          "image_url": "https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg",
+          "alt_text": "Corporate Headquarters Lobby",
+          "sort_order": 2
+        },
+        {
+          "id": "2-3",
+          "image_url": "https://images.pexels.com/photos/323772/pexels-photo-323772.jpeg",
+          "alt_text": "Corporate Headquarters Office Space",
+          "sort_order": 3
+        }
+      ],
+      "created_at": "2023-06-20T14:30:00Z",
+      "updated_at": "2023-06-20T14:30:00Z"
+    },
+    {
+      "id": "3",
+      "title": "Luxury Penthouse",
+      "category": "Residential",
+      "location": "Miami",
+      "year": "2024",
+      "description": "High-end apartment with panoramic city views and premium finishes.",
+      "details": "This luxury penthouse showcases the finest in urban living with breathtaking panoramic views, premium materials, and cutting-edge smart home integration. Every detail has been carefully curated to create an unparalleled living experience.",
+      "client": "Private Client",
+      "area": "3,200 sq ft",
+      "duration": "12 months",
+      "featured": true,
+      "main_image": "https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg",
+      "additional_images": [
+        "https://images.pexels.com/photos/2102587/pexels-photo-2102587.jpeg",
+        "https://images.pexels.com/photos/323772/pexels-photo-323772.jpeg",
+        "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg"
+      ],
+      "project_images": [
+        {
+          "id": "3-1",
+          "image_url": "https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg",
+          "alt_text": "Luxury Penthouse View",
+          "sort_order": 1
+        },
+        {
+          "id": "3-2",
+          "image_url": "https://images.pexels.com/photos/2102587/pexels-photo-2102587.jpeg",
+          "alt_text": "Luxury Penthouse Interior",
+          "sort_order": 2
+        },
+        {
+          "id": "3-3",
+          "image_url": "https://images.pexels.com/photos/323772/pexels-photo-323772.jpeg",
+          "alt_text": "Luxury Penthouse Kitchen",
+          "sort_order": 3
+        }
+      ],
+      "created_at": "2024-03-10T09:15:00Z",
+      "updated_at": "2024-03-10T09:15:00Z"
+    },
+    {
+      "id": "4",
+      "title": "Business Complex",
+      "category": "Commercial",
+      "location": "Chicago",
+      "year": "2023",
+      "description": "Multi-use development combining retail, office, and hospitality spaces.",
+      "details": "A comprehensive mixed-use development that creates a vibrant urban ecosystem. The complex integrates retail, office, and hospitality functions while maintaining architectural coherence and environmental sustainability.",
+      "client": "Urban Development Group",
+      "area": "50,000 sq ft",
+      "duration": "36 months",
+      "featured": false,
+      "main_image": "https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg",
+      "project_images": [
+        {
+          "id": "4-1",
+          "image_url": "https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg",
+          "alt_text": "Business Complex Exterior",
+          "sort_order": 1
+        }
+      ],
+      "created_at": "2023-08-05T16:45:00Z",
+      "updated_at": "2023-08-05T16:45:00Z"
+    },
+    {
+      "id": "5",
+      "title": "Eco-Friendly Home",
+      "category": "Residential",
+      "location": "Portland",
+      "year": "2024",
+      "description": "Sustainable family home with solar panels and natural materials.",
+      "details": "A pioneering example of sustainable residential architecture that achieves net-zero energy consumption. The home features solar panels, rainwater harvesting, natural ventilation systems, and locally sourced materials.",
+      "client": "Green Living Family",
+      "area": "2,800 sq ft",
+      "duration": "15 months",
+      "featured": false,
+      "main_image": "https://images.pexels.com/photos/2102587/pexels-photo-2102587.jpeg",
+      "project_images": [
+        {
+          "id": "5-1",
+          "image_url": "https://images.pexels.com/photos/2102587/pexels-photo-2102587.jpeg",
+          "alt_text": "Eco-Friendly Home Exterior",
+          "sort_order": 1
+        }
+      ],
+      "created_at": "2024-02-28T11:20:00Z",
+      "updated_at": "2024-02-28T11:20:00Z"
+    },
+    {
+      "id": "6",
+      "title": "Urban Loft",
+      "category": "Residential",
+      "location": "Brooklyn",
+      "year": "2023",
+      "description": "Industrial-style loft conversion in a historic brick building.",
+      "details": "A thoughtful conversion of a historic industrial building into a modern urban loft. The design preserves the building's industrial character while introducing contemporary amenities and sustainable systems.",
+      "client": "Urban Professional",
+      "area": "1,800 sq ft",
+      "duration": "10 months",
+      "featured": false,
+      "main_image": "https://images.pexels.com/photos/323772/pexels-photo-323772.jpeg",
+      "project_images": [
+        {
+          "id": "6-1",
+          "image_url": "https://images.pexels.com/photos/323772/pexels-photo-323772.jpeg",
+          "alt_text": "Urban Loft Interior",
+          "sort_order": 1
+        }
+      ],
+      "created_at": "2023-11-12T13:30:00Z",
+      "updated_at": "2023-11-12T13:30:00Z"
+    }
+  ],
+  "team_members": [
+    {
+      "id": "1",
+      "name": "Alex Rodriguez",
+      "position": "Principal Architect",
+      "bio": "Lead architect with over 15 years of experience in sustainable design and urban planning.",
+      "image_url": "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg",
+      "email": "alex@26asdesign.com",
+      "linkedin_url": "https://linkedin.com/in/alexrodriguez",
+      "sort_order": 1,
+      "active": true,
+      "created_at": "2023-01-01T00:00:00Z",
+      "updated_at": "2023-01-01T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "name": "Sarah Kim",
+      "position": "Design Director",
+      "bio": "Creative director specializing in interior design and space optimization for modern living.",
+      "image_url": "https://images.pexels.com/photos/3777946/pexels-photo-3777946.jpeg",
+      "email": "sarah@26asdesign.com",
+      "linkedin_url": "https://linkedin.com/in/sarahkim",
+      "sort_order": 2,
+      "active": true,
+      "created_at": "2023-01-01T00:00:00Z",
+      "updated_at": "2023-01-01T00:00:00Z"
+    },
+    {
+      "id": "3",
+      "name": "Michael Chen",
+      "position": "Project Manager",
+      "bio": "Experienced project manager ensuring timely delivery and quality execution of all projects.",
+      "image_url": "https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg",
+      "email": "michael@26asdesign.com",
+      "linkedin_url": "https://linkedin.com/in/michaelchen",
+      "sort_order": 3,
+      "active": true,
+      "created_at": "2023-01-01T00:00:00Z",
+      "updated_at": "2023-01-01T00:00:00Z"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "1",
+      "client_name": "Sarah Johnson",
+      "client_position": "CEO, Tech Innovations",
+      "testimonial_text": "26AS Design Studio transformed our office space into a modern, functional workplace that truly reflects our company culture.",
+      "rating": 5,
+      "project_id": "2",
+      "active": true,
+      "created_at": "2023-07-01T00:00:00Z",
+      "updated_at": "2023-07-01T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "client_name": "Michael Chen",
+      "client_position": "Homeowner",
+      "testimonial_text": "The team delivered beyond our expectations. Our new home is a perfect blend of contemporary design and practical living.",
+      "rating": 5,
+      "project_id": "1",
+      "active": true,
+      "created_at": "2024-02-01T00:00:00Z",
+      "updated_at": "2024-02-01T00:00:00Z"
+    },
+    {
+      "id": "3",
+      "client_name": "Lisa Rodriguez",
+      "client_position": "Hotel Manager",
+      "testimonial_text": "Working with 26AS was seamless. They understood our vision and created a space that our guests absolutely love.",
+      "rating": 5,
+      "project_id": "3",
+      "active": true,
+      "created_at": "2024-04-01T00:00:00Z",
+      "updated_at": "2024-04-01T00:00:00Z"
+    }
+  ],
+  "site_settings": {
+    "stats": {
+      "projectsCompleted": 150,
+      "yearsExperience": 12,
+      "happyClients": 200,
+      "successRate": 95
+    },
+    "contact_info": {
+      "address": "Mumbai, Maharashtra, India",
+      "phone": "+91 98765 43210",
+      "email": "info@26asdesign.com"
+    },
+    "social_links": {
+      "facebook": "https://facebook.com/26asdesign",
+      "instagram": "https://instagram.com/26asdesign",
+      "twitter": "https://twitter.com/26asdesign",
+      "youtube": "https://youtube.com/@26asdesign",
+      "linkedin": "https://linkedin.com/company/26asdesign",
+      "behance": "https://behance.net/26asdesign"
+    },
+    "hero_slides": [
+      {
+        "image": "https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg",
+        "title": "Modern Architecture",
+        "subtitle": "Creating spaces that inspire"
+      },
+      {
+        "image": "https://images.pexels.com/photos/1109541/pexels-photo-1109541.jpeg",
+        "title": "Innovative Design",
+        "subtitle": "Where form meets function"
+      },
+      {
+        "image": "https://images.pexels.com/photos/2724749/pexels-photo-2724749.jpeg",
+        "title": "Contemporary Living",
+        "subtitle": "Redefining residential spaces"
+      }
+    ]
+  },
+  "admin_users": [
+    {
+      "id": "1",
+      "username": "superadmin",
+      "password_hash": "$2b$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "role": "super_admin",
+      "permissions": {
+        "projects": true,
+        "team": true,
+        "stats": true,
+        "contact": true,
+        "social": true,
+        "users": true
+      },
+      "active": true,
+      "created_at": "2023-01-01T00:00:00Z",
+      "updated_at": "2023-01-01T00:00:00Z",
+      "last_login": "2025-09-09T10:18:55.865Z"
+    },
+    {
+      "id": "2",
+      "username": "admin",
+      "password_hash": "$2b$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "role": "admin",
+      "permissions": {
+        "projects": true,
+        "team": true,
+        "stats": false,
+        "contact": false,
+        "social": false,
+        "users": false
+      },
+      "active": true,
+      "created_at": "2023-01-01T00:00:00Z",
+      "updated_at": "2023-01-01T00:00:00Z",
+      "last_login": null
+    }
+  ]
+}
